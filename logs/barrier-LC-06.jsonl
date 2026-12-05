@@ -1,0 +1,8 @@
+{"ts":"2026-12-04T18:31:22.120Z","level":"info","tag":"LC-06","msg":"detection layer attached","name":"gru-physio (DL)"}
+{"ts":"2026-12-04T18:31:22.121Z","level":"info","tag":"LC-06","msg":"crossing LC-06 \"Mohakhali\"","chainageM":8069,"httpPort":7006,"udpPort":7306,"profile":"hardened"}
+{"ts":"2026-12-04T18:31:22.124Z","level":"info","tag":"LC-06","msg":"direct path listening on ws://0.0.0.0:7006/direct (HTTP /status,/metrics)"}
+{"ts":"2026-12-04T18:31:22.124Z","level":"info","tag":"LC-06","msg":"direct path (UDP) listening on 0.0.0.0:7306"}
+{"ts":"2026-12-04T18:31:22.128Z","level":"info","tag":"LC-06","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-06"}
+{"ts":"2026-12-04T18:31:27.206Z","level":"warn","tag":"LC-06","msg":"link to broker lost"}
+{"ts":"2026-12-04T18:31:28.808Z","level":"info","tag":"LC-06","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-06"}
+{"ts":"2026-12-04T18:31:34.207Z","level":"warn","tag":"LC-06","msg":"link to broker lost"}

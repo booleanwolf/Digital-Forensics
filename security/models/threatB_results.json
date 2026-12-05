@@ -1,0 +1,121 @@
+{
+  "random_forest": {
+    "precision": 0.9775967413441955,
+    "recall": 1.0,
+    "f1": 0.9886714727085478,
+    "fpr": 0.0125,
+    "accuracy": 0.9919117647058824,
+    "tp": 480,
+    "fp": 11,
+    "tn": 869,
+    "fn": 0,
+    "roc_auc": 0.9992495265151515,
+    "per_attack": {
+      "cmd-flood": 1.0,
+      "cmd-release": 1.0,
+      "enum": 1.0,
+      "hijack": 1.0,
+      "recon": 1.0,
+      "state-forge": 1.0
+    },
+    "kind": "supervised",
+    "feature_importance": {
+      "connectsPerMin": 0.4210827969453905,
+      "publishRate": 0.012392904445507159,
+      "subscribeCount": 0.2171377620837324,
+      "distinctPubTopics": 0.009246281762847626,
+      "distinctSubTopics": 0.20959161858526193,
+      "cmdPubFrac": 0.0004629438218298777,
+      "statePubFrac": 0.0004453491738955287,
+      "topicEntropy": 0.0023676104652900314,
+      "pubSubRatio": 0.05293108492906917,
+      "fanout": 0.012670519686384394,
+      "wildcardSubFrac": 0.03969862960848148,
+      "avgPayloadB": 0.02197249849230972
+    }
+  },
+  "gradient_boost": {
+    "precision": 0.977366255144033,
+    "recall": 0.9895833333333334,
+    "f1": 0.9834368530020704,
+    "fpr": 0.0125,
+    "accuracy": 0.9882352941176471,
+    "tp": 475,
+    "fp": 11,
+    "tn": 869,
+    "fn": 5,
+    "roc_auc": 0.9990625,
+    "per_attack": {
+      "cmd-flood": 1.0,
+      "cmd-release": 1.0,
+      "enum": 1.0,
+      "hijack": 1.0,
+      "recon": 0.9375,
+      "state-forge": 1.0
+    },
+    "kind": "supervised"
+  },
+  "logreg": {
+    "precision": 0.9775967413441955,
+    "recall": 1.0,
+    "f1": 0.9886714727085478,
+    "fpr": 0.0125,
+    "accuracy": 0.9919117647058824,
+    "tp": 480,
+    "fp": 11,
+    "tn": 869,
+    "fn": 0,
+    "roc_auc": 0.9987050189393939,
+    "per_attack": {
+      "cmd-flood": 1.0,
+      "cmd-release": 1.0,
+      "enum": 1.0,
+      "hijack": 1.0,
+      "recon": 1.0,
+      "state-forge": 1.0
+    },
+    "kind": "supervised"
+  },
+  "mlp": {
+    "precision": 0.9775967413441955,
+    "recall": 1.0,
+    "f1": 0.9886714727085478,
+    "fpr": 0.0125,
+    "accuracy": 0.9919117647058824,
+    "tp": 480,
+    "fp": 11,
+    "tn": 869,
+    "fn": 0,
+    "roc_auc": 0.9987050189393939,
+    "per_attack": {
+      "cmd-flood": 1.0,
+      "cmd-release": 1.0,
+      "enum": 1.0,
+      "hijack": 1.0,
+      "recon": 1.0,
+      "state-forge": 1.0
+    },
+    "kind": "supervised (DL)"
+  },
+  "isolation_forest": {
+    "precision": 0.9484126984126984,
+    "recall": 0.9958333333333333,
+    "f1": 0.9715447154471545,
+    "fpr": 0.029545454545454545,
+    "accuracy": 0.9794117647058823,
+    "tp": 478,
+    "fp": 26,
+    "tn": 854,
+    "fn": 2,
+    "roc_auc": 0.9926609848484849,
+    "per_attack": {
+      "cmd-flood": 1.0,
+      "cmd-release": 0.975,
+      "enum": 1.0,
+      "hijack": 1.0,
+      "recon": 1.0,
+      "state-forge": 1.0
+    },
+    "kind": "unsupervised"
+  }
+}

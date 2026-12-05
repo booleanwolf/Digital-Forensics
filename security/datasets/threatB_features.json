@@ -1,0 +1,17 @@
+{
+  "FEATURE_NAMES": [
+    "connectsPerMin",
+    "publishRate",
+    "subscribeCount",
+    "distinctPubTopics",
+    "distinctSubTopics",
+    "cmdPubFrac",
+    "statePubFrac",
+    "topicEntropy",
+    "pubSubRatio",
+    "fanout",
+    "wildcardSubFrac",
+    "avgPayloadB"
+  ],
+  "WINDOW_S": 5
+}

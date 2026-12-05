@@ -1,0 +1,10 @@
+{"ts":"2026-12-04T18:31:22.365Z","level":"info","tag":"LC-10","msg":"detection layer attached","name":"gru-physio (DL)"}
+{"ts":"2026-12-04T18:31:22.365Z","level":"info","tag":"LC-10","msg":"crossing LC-10 \"Uttara\"","chainageM":18213,"httpPort":7010,"udpPort":7310,"profile":"hardened"}
+{"ts":"2026-12-04T18:31:22.368Z","level":"info","tag":"LC-10","msg":"direct path listening on ws://0.0.0.0:7010/direct (HTTP /status,/metrics)"}
+{"ts":"2026-12-04T18:31:22.369Z","level":"info","tag":"LC-10","msg":"direct path (UDP) listening on 0.0.0.0:7310"}
+{"ts":"2026-12-04T18:31:22.372Z","level":"info","tag":"LC-10","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-10"}
+{"ts":"2026-12-04T18:31:25.160Z","level":"info","tag":"LC-10","msg":"direct link established","train":"T-7002","remote":"127.0.0.1:53882"}
+{"ts":"2026-12-04T18:31:25.411Z","level":"warn","tag":"LC-10","msg":"message flagged, still actioned","trainId":"T-7002","label":"borderline","score":0.6494}
+{"ts":"2026-12-04T18:31:25.659Z","level":"warn","tag":"LC-10","msg":"message flagged, still actioned","trainId":"T-7002","label":"borderline","score":0.4095}
+{"ts":"2026-12-04T18:31:28.206Z","level":"warn","tag":"LC-10","msg":"link to broker lost"}
+{"ts":"2026-12-04T18:31:29.807Z","level":"info","tag":"LC-10","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-10"}

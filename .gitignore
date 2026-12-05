@@ -1,0 +1,19 @@
+# Python virtualenv
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Secrets — never commit these
+.env
+.env.local
+.env.*.local
+*.token
+secrets/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp

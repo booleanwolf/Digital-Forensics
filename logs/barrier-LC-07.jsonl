@@ -1,0 +1,8 @@
+{"ts":"2026-12-04T18:31:22.184Z","level":"info","tag":"LC-07","msg":"detection layer attached","name":"gru-physio (DL)"}
+{"ts":"2026-12-04T18:31:22.185Z","level":"info","tag":"LC-07","msg":"crossing LC-07 \"Banani\"","chainageM":9636,"httpPort":7007,"udpPort":7307,"profile":"hardened"}
+{"ts":"2026-12-04T18:31:22.188Z","level":"info","tag":"LC-07","msg":"direct path listening on ws://0.0.0.0:7007/direct (HTTP /status,/metrics)"}
+{"ts":"2026-12-04T18:31:22.188Z","level":"info","tag":"LC-07","msg":"direct path (UDP) listening on 0.0.0.0:7307"}
+{"ts":"2026-12-04T18:31:22.192Z","level":"info","tag":"LC-07","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-07"}
+{"ts":"2026-12-04T18:31:27.207Z","level":"warn","tag":"LC-07","msg":"link to broker lost"}
+{"ts":"2026-12-04T18:31:28.808Z","level":"info","tag":"LC-07","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-07"}
+{"ts":"2026-12-04T18:31:34.207Z","level":"warn","tag":"LC-07","msg":"link to broker lost"}

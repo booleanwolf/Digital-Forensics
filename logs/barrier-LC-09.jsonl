@@ -1,0 +1,10 @@
+{"ts":"2026-12-04T18:31:22.303Z","level":"info","tag":"LC-09","msg":"detection layer attached","name":"gru-physio (DL)"}
+{"ts":"2026-12-04T18:31:22.304Z","level":"info","tag":"LC-09","msg":"crossing LC-09 \"Airport\"","chainageM":16096,"httpPort":7009,"udpPort":7309,"profile":"hardened"}
+{"ts":"2026-12-04T18:31:22.307Z","level":"info","tag":"LC-09","msg":"direct path listening on ws://0.0.0.0:7009/direct (HTTP /status,/metrics)"}
+{"ts":"2026-12-04T18:31:22.307Z","level":"info","tag":"LC-09","msg":"direct path (UDP) listening on 0.0.0.0:7309"}
+{"ts":"2026-12-04T18:31:22.311Z","level":"info","tag":"LC-09","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-09"}
+{"ts":"2026-12-04T18:31:25.163Z","level":"info","tag":"LC-09","msg":"direct link established","train":"T-7002","remote":"127.0.0.1:47994"}
+{"ts":"2026-12-04T18:31:25.411Z","level":"warn","tag":"LC-09","msg":"message flagged, still actioned","trainId":"T-7002","label":"borderline","score":0.6494}
+{"ts":"2026-12-04T18:31:25.659Z","level":"warn","tag":"LC-09","msg":"message flagged, still actioned","trainId":"T-7002","label":"borderline","score":0.4095}
+{"ts":"2026-12-04T18:31:28.205Z","level":"warn","tag":"LC-09","msg":"link to broker lost"}
+{"ts":"2026-12-04T18:31:29.807Z","level":"info","tag":"LC-09","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-09"}

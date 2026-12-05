@@ -1,0 +1,13 @@
+{"ts":"2026-12-04T18:31:22.775Z","level":"info","tag":"occ-server","msg":"detection layer attached","name":"gru-physio (DL)"}
+{"ts":"2026-12-04T18:31:22.779Z","level":"info","tag":"occ-server","msg":"OCC server on http://0.0.0.0:8080"}
+{"ts":"2026-12-04T18:31:22.779Z","level":"info","tag":"occ-server","msg":"  dashboard  http://localhost:8080/"}
+{"ts":"2026-12-04T18:31:22.779Z","level":"info","tag":"occ-server","msg":"  train app  http://localhost:8080/train/"}
+{"ts":"2026-12-04T18:31:22.782Z","level":"info","tag":"occ-server","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"occ-server"}
+{"ts":"2026-12-04T18:31:25.959Z","level":"warn","tag":"occ-server","msg":"telemetry flagged","trainId":"T-7001","label":"borderline","score":0.5766}
+{"ts":"2026-12-04T18:31:26.910Z","level":"warn","tag":"occ-server","msg":"telemetry flagged","trainId":"T-7002","label":"borderline","score":0.459}
+{"ts":"2026-12-04T18:31:27.157Z","level":"warn","tag":"occ-server","msg":"telemetry flagged","trainId":"T-7002","label":"borderline","score":0.4511}
+{"ts":"2026-12-04T18:31:27.957Z","level":"warn","tag":"occ-server","msg":"telemetry flagged","trainId":"T-7001","label":"borderline","score":0.5609}
+{"ts":"2026-12-04T18:31:28.908Z","level":"warn","tag":"occ-server","msg":"telemetry flagged","trainId":"T-7002","label":"borderline","score":0.389}
+{"ts":"2026-12-04T18:31:29.958Z","level":"warn","tag":"occ-server","msg":"telemetry flagged","trainId":"T-7001","label":"borderline","score":0.5324}
+{"ts":"2026-12-04T18:31:31.960Z","level":"warn","tag":"occ-server","msg":"telemetry flagged","trainId":"T-7001","label":"borderline","score":0.5689}
+{"ts":"2026-12-04T18:31:33.960Z","level":"warn","tag":"occ-server","msg":"telemetry flagged","trainId":"T-7001","label":"borderline","score":0.5578}

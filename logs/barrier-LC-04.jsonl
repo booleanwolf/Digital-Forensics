@@ -1,0 +1,8 @@
+{"ts":"2026-12-04T18:31:21.998Z","level":"info","tag":"LC-04","msg":"detection layer attached","name":"gru-physio (DL)"}
+{"ts":"2026-12-04T18:31:21.998Z","level":"info","tag":"LC-04","msg":"crossing LC-04 \"Moghbazar\"","chainageM":4634,"httpPort":7004,"udpPort":7304,"profile":"hardened"}
+{"ts":"2026-12-04T18:31:22.001Z","level":"info","tag":"LC-04","msg":"direct path listening on ws://0.0.0.0:7004/direct (HTTP /status,/metrics)"}
+{"ts":"2026-12-04T18:31:22.002Z","level":"info","tag":"LC-04","msg":"direct path (UDP) listening on 0.0.0.0:7304"}
+{"ts":"2026-12-04T18:31:22.005Z","level":"info","tag":"LC-04","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-04"}
+{"ts":"2026-12-04T18:31:27.205Z","level":"warn","tag":"LC-04","msg":"link to broker lost"}
+{"ts":"2026-12-04T18:31:28.806Z","level":"info","tag":"LC-04","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-04"}
+{"ts":"2026-12-04T18:31:34.206Z","level":"warn","tag":"LC-04","msg":"link to broker lost"}

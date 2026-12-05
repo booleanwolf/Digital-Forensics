@@ -1,0 +1,93 @@
+/* RailCop Operations Control Centre -- wall-display styling.
+   High information density, no gradients competing with status colour. */
+:root{
+  --bg:#080b10; --card:#111722; --card2:#182030; --line:#232d3d;
+  --ink:#e6ecf7; --dim:#8c9ab0; --faint:#56637a;
+  --green:#2bd99f; --amber:#ffb627; --red:#ff4d5e; --blue:#4da8ff; --violet:#b47bff;
+  --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+
+/* ------------------------------------------------------------- topbar */
+.topbar{display:flex;align-items:center;gap:20px;padding:10px 18px;
+  background:#05070a;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;color:var(--amber);font-weight:700;letter-spacing:.14em;font-size:13px}
+.brand em{color:var(--faint);font-style:normal;margin-left:5px;letter-spacing:.2em}
+.tabs{display:flex;gap:3px;background:var(--card2);padding:3px;border-radius:9px}
+.tabs button{background:none;border:none;color:var(--dim);padding:7px 15px;border-radius:7px;
+  font:600 13px inherit;cursor:pointer}
+.tabs button.on{background:var(--amber);color:#1a1200}
+.status{margin-left:auto;display:flex;align-items:center;gap:8px}
+.pill{font-family:var(--mono);font-size:11px;padding:4px 10px;border-radius:999px;
+  background:var(--card2);border:1px solid var(--line);color:var(--dim);white-space:nowrap}
+.pill.ok{color:var(--green);border-color:#1d5f49}
+.pill.bad{color:var(--red);border-color:#6b2730}
+.pill.warn{color:var(--amber);border-color:#6b5420}
+.clock{font-family:var(--mono);font-size:12px;color:var(--faint)}
+
+main{padding:16px;display:grid;gap:16px;max-width:1460px;margin:0 auto}
+.view{display:none;gap:16px;grid-template-columns:1fr}
+.view.on{display:grid}
+
+/* -------------------------------------------------------------- cards */
+.card{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:15px}
+.cardHead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
+.cardHead h2{margin:0;font-size:13px;font-weight:650;letter-spacing:.09em;text-transform:uppercase;color:var(--dim)}
+.muted{color:var(--faint);font-size:11.5px;font-family:var(--mono)}
+
+.grid-kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px}
+.kpi label{display:block;font-size:9.5px;text-transform:uppercase;letter-spacing:.12em;color:var(--faint);margin-bottom:6px}
+.kpi b{display:block;font-family:var(--mono);font-size:30px;line-height:1;font-variant-numeric:tabular-nums}
+.kpi small{display:block;color:var(--faint);font-size:11px;margin-top:5px;font-family:var(--mono)}
+.kpi.alertable.hot b{color:var(--red)}
+.kpi.alertable.hot{border-color:#6b2730;background:#1a1016}
+
+canvas{width:100%;height:auto;display:block;border-radius:9px;background:#0a0e14}
+
+/* ------------------------------------------------------------- tables */
+.tableWrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:12px}
+th{text-align:left;color:var(--faint);font-weight:600;text-transform:uppercase;letter-spacing:.08em;
+  font-size:9.5px;padding:7px 9px;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:7px 9px;border-bottom:1px solid #161d29;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:hover td{background:#141b26}
+td.g{color:var(--green)} td.a{color:var(--amber)} td.r{color:var(--red)} td.b{color:var(--blue)} td.d{color:var(--faint)}
+
+/* ---------------------------------------------------------- crossings */
+.crossGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:13px}
+.xcard{background:var(--card);border:1px solid var(--line);border-radius:13px;padding:14px;position:relative;overflow:hidden}
+.xcard.closed{border-color:#6b2730}
+.xcard.failsafe{border-color:var(--red);background:#1a1016}
+.xcard.moving{border-color:#6b5420}
+.xhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.xid{font-family:var(--mono);font-size:12px;color:var(--amber);font-weight:700}
+.xstate{font-family:var(--mono);font-size:10.5px;padding:3px 8px;border-radius:5px;background:var(--card2);color:var(--dim)}
+.xstate.OPEN{color:var(--green)} .xstate.CLOSED,.xstate.FAILSAFE_CLOSED{color:var(--red)}
+.xstate.CLOSING,.xstate.OPENING{color:var(--amber)}
+.xstate.OFFLINE{color:var(--faint)}
+.xname{font-size:16px;font-weight:620;margin-bottom:10px}
+.boomViz{height:86px;margin-bottom:10px;position:relative}
+.xrow{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--dim);padding:2px 0}
+.xrow b{color:var(--ink)}
+.pathChips{display:flex;gap:6px;margin:9px 0 4px}
+.chipP{flex:1;text-align:center;font-family:var(--mono);font-size:9.5px;padding:5px 2px;border-radius:6px;
+  background:var(--card2);border:1px solid var(--line);color:var(--faint);letter-spacing:.05em}
+.chipP.up{color:var(--green);border-color:#1d5f49;background:#0d1a16}
+.chipP.degraded{color:var(--amber);border-color:#6b5420;background:#1a160d}
+.chipP.down,.chipP.never{color:var(--red);border-color:#6b2730;background:#1a1016}
+
+/* --------------------------------------------------------------- feed */
+.feed{font-family:var(--mono);font-size:11.5px;max-height:460px;overflow-y:auto}
+.feed .ev{display:grid;grid-template-columns:72px 110px 150px 1fr;gap:10px;padding:5px 0;border-bottom:1px solid #161d29}
+.feed time{color:var(--faint)}
+.feed .node{color:var(--blue)}
+.feed .kind{font-weight:600}
+.feed .kind.envelope_reject,.feed .kind.cmd_reject{color:var(--amber)}
+.feed .kind.detector_reject{color:var(--red)}
+.feed .kind.detector_flag{color:var(--amber)}
+.feed .kind.path_divergence{color:var(--violet)}
+.feed .kind.failsafe_engaged{color:var(--red)}
+.feed .detail{color:var(--dim);word-break:break-word;white-space:normal}
+.empty{color:var(--faint);font-family:var(--mono);font-size:12px;padding:18px;text-align:center}

@@ -1,0 +1,13 @@
+{
+  "name": "RailCop Trainborne Unit",
+  "short_name": "RailCop TBU",
+  "description": "Onboard telemetry transmitter for the RailCop automated level-crossing system.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0e13",
+  "theme_color": "#0b0e13",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

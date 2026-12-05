@@ -1,0 +1,13 @@
+{"ts":"2026-12-04T18:31:21.817Z","level":"info","tag":"LC-01","msg":"detection layer attached","name":"gru-physio (DL)"}
+{"ts":"2026-12-04T18:31:21.818Z","level":"info","tag":"LC-01","msg":"crossing LC-01 \"Mouchak\"","chainageM":835,"httpPort":7001,"udpPort":7301,"profile":"hardened"}
+{"ts":"2026-12-04T18:31:21.821Z","level":"info","tag":"LC-01","msg":"direct path listening on ws://0.0.0.0:7001/direct (HTTP /status,/metrics)"}
+{"ts":"2026-12-04T18:31:21.821Z","level":"info","tag":"LC-01","msg":"direct path (UDP) listening on 0.0.0.0:7301"}
+{"ts":"2026-12-04T18:31:21.826Z","level":"info","tag":"LC-01","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-01"}
+{"ts":"2026-12-04T18:31:23.957Z","level":"info","tag":"LC-01","msg":"direct link established","train":"T-7001","remote":"127.0.0.1:37474"}
+{"ts":"2026-12-04T18:31:24.208Z","level":"warn","tag":"LC-01","msg":"message flagged, still actioned","trainId":"T-7001","label":"borderline","score":0.4984}
+{"ts":"2026-12-04T18:31:24.456Z","level":"warn","tag":"LC-01","msg":"message flagged, still actioned","trainId":"T-7001","label":"borderline","score":0.4423}
+{"ts":"2026-12-04T18:31:24.706Z","level":"warn","tag":"LC-01","msg":"message flagged, still actioned","trainId":"T-7001","label":"borderline","score":0.4214}
+{"ts":"2026-12-04T18:31:24.955Z","level":"warn","tag":"LC-01","msg":"message flagged, still actioned","trainId":"T-7001","label":"borderline","score":0.3908}
+{"ts":"2026-12-04T18:31:27.204Z","level":"warn","tag":"LC-01","msg":"link to broker lost"}
+{"ts":"2026-12-04T18:31:28.805Z","level":"info","tag":"LC-01","msg":"connected to broker","url":"mqtt://127.0.0.1:1883","clientId":"LC-01"}
+{"ts":"2026-12-04T18:31:34.205Z","level":"warn","tag":"LC-01","msg":"link to broker lost"}

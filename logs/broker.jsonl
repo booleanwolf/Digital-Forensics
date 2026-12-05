@@ -1,0 +1,195 @@
+{"ts":"2026-12-04T18:31:21.198Z","level":"info","tag":"broker","msg":"MQTT IDS attached","name":"mqtt-mlp (DL)"}
+{"ts":"2026-12-04T18:31:21.201Z","level":"info","tag":"broker","msg":"MQTT/TCP listening on 0.0.0.0:1883"}
+{"ts":"2026-12-04T18:31:21.201Z","level":"info","tag":"broker","msg":"MQTT/WebSocket listening on ws://0.0.0.0:9001/mqtt"}
+{"ts":"2026-12-04T18:31:21.201Z","level":"info","tag":"broker","msg":"broker ready","profile":"hardened","auth":"required"}
+{"ts":"2026-12-04T18:31:21.824Z","level":"debug","tag":"broker","msg":"socket open","n":1,"kind":"tcp","remote":"127.0.0.1:37130"}
+{"ts":"2026-12-04T18:31:21.825Z","level":"info","tag":"broker","msg":"client connected","id":"LC-01","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:21.827Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-01","filter":"railcop/barrier/LC-01/cmd","qos":1}
+{"ts":"2026-12-04T18:31:21.885Z","level":"debug","tag":"broker","msg":"socket open","n":2,"kind":"tcp","remote":"127.0.0.1:37132"}
+{"ts":"2026-12-04T18:31:21.887Z","level":"info","tag":"broker","msg":"client connected","id":"LC-02","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:21.888Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-02","filter":"railcop/barrier/LC-02/cmd","qos":1}
+{"ts":"2026-12-04T18:31:21.946Z","level":"debug","tag":"broker","msg":"socket open","n":3,"kind":"tcp","remote":"127.0.0.1:37144"}
+{"ts":"2026-12-04T18:31:21.948Z","level":"info","tag":"broker","msg":"client connected","id":"LC-03","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:21.949Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-03","filter":"railcop/barrier/LC-03/cmd","qos":1}
+{"ts":"2026-12-04T18:31:22.003Z","level":"debug","tag":"broker","msg":"socket open","n":4,"kind":"tcp","remote":"127.0.0.1:37158"}
+{"ts":"2026-12-04T18:31:22.005Z","level":"info","tag":"broker","msg":"client connected","id":"LC-04","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:22.006Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-04","filter":"railcop/barrier/LC-04/cmd","qos":1}
+{"ts":"2026-12-04T18:31:22.065Z","level":"debug","tag":"broker","msg":"socket open","n":5,"kind":"tcp","remote":"127.0.0.1:37174"}
+{"ts":"2026-12-04T18:31:22.067Z","level":"info","tag":"broker","msg":"client connected","id":"LC-05","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:22.068Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-05","filter":"railcop/barrier/LC-05/cmd","qos":1}
+{"ts":"2026-12-04T18:31:22.126Z","level":"debug","tag":"broker","msg":"socket open","n":6,"kind":"tcp","remote":"127.0.0.1:37180"}
+{"ts":"2026-12-04T18:31:22.128Z","level":"info","tag":"broker","msg":"client connected","id":"LC-06","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:22.128Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-06","filter":"railcop/barrier/LC-06/cmd","qos":1}
+{"ts":"2026-12-04T18:31:22.190Z","level":"debug","tag":"broker","msg":"socket open","n":7,"kind":"tcp","remote":"127.0.0.1:37188"}
+{"ts":"2026-12-04T18:31:22.191Z","level":"info","tag":"broker","msg":"client connected","id":"LC-07","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:22.192Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-07","filter":"railcop/barrier/LC-07/cmd","qos":1}
+{"ts":"2026-12-04T18:31:22.249Z","level":"debug","tag":"broker","msg":"socket open","n":8,"kind":"tcp","remote":"127.0.0.1:37192"}
+{"ts":"2026-12-04T18:31:22.251Z","level":"info","tag":"broker","msg":"client connected","id":"LC-08","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:22.252Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-08","filter":"railcop/barrier/LC-08/cmd","qos":1}
+{"ts":"2026-12-04T18:31:22.309Z","level":"debug","tag":"broker","msg":"socket open","n":9,"kind":"tcp","remote":"127.0.0.1:37206"}
+{"ts":"2026-12-04T18:31:22.310Z","level":"info","tag":"broker","msg":"client connected","id":"LC-09","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:22.311Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-09","filter":"railcop/barrier/LC-09/cmd","qos":1}
+{"ts":"2026-12-04T18:31:22.370Z","level":"debug","tag":"broker","msg":"socket open","n":10,"kind":"tcp","remote":"127.0.0.1:37220"}
+{"ts":"2026-12-04T18:31:22.372Z","level":"info","tag":"broker","msg":"client connected","id":"LC-10","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:22.373Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-10","filter":"railcop/barrier/LC-10/cmd","qos":1}
+{"ts":"2026-12-04T18:31:22.781Z","level":"debug","tag":"broker","msg":"socket open","n":11,"kind":"tcp","remote":"127.0.0.1:37222"}
+{"ts":"2026-12-04T18:31:22.782Z","level":"info","tag":"broker","msg":"client connected","id":"occ-server","role":"server","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:22.783Z","level":"debug","tag":"broker","msg":"subscribed","id":"occ-server","filter":"railcop/train/+/telemetry","qos":1}
+{"ts":"2026-12-04T18:31:22.783Z","level":"debug","tag":"broker","msg":"subscribed","id":"occ-server","filter":"railcop/barrier/+/state","qos":0}
+{"ts":"2026-12-04T18:31:22.783Z","level":"debug","tag":"broker","msg":"subscribed","id":"occ-server","filter":"railcop/security/event","qos":0}
+{"ts":"2026-12-04T18:31:22.783Z","level":"debug","tag":"broker","msg":"subscribed","id":"occ-server","filter":"$SYS/broker/stats","qos":0}
+{"ts":"2026-12-04T18:31:23.952Z","level":"debug","tag":"broker","msg":"socket open","n":12,"kind":"tcp","remote":"127.0.0.1:37236"}
+{"ts":"2026-12-04T18:31:23.953Z","level":"info","tag":"broker","msg":"client connected","id":"T-7001","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:24.202Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7001","score":1}
+{"ts":"2026-12-04T18:31:24.203Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7001"}
+{"ts":"2026-12-04T18:31:24.203Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7001","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:25.155Z","level":"debug","tag":"broker","msg":"socket open","n":13,"kind":"tcp","remote":"127.0.0.1:37252"}
+{"ts":"2026-12-04T18:31:25.156Z","level":"info","tag":"broker","msg":"client connected","id":"T-7002","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:25.202Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7002","score":1}
+{"ts":"2026-12-04T18:31:25.202Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7002"}
+{"ts":"2026-12-04T18:31:25.202Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7002","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:25.805Z","level":"debug","tag":"broker","msg":"socket open","n":14,"kind":"tcp","remote":"127.0.0.1:37268"}
+{"ts":"2026-12-04T18:31:25.805Z","level":"info","tag":"broker","msg":"client connected","id":"T-7001","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:26.202Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7001","score":0.9989}
+{"ts":"2026-12-04T18:31:26.202Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7001"}
+{"ts":"2026-12-04T18:31:26.202Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7001","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:26.804Z","level":"debug","tag":"broker","msg":"socket open","n":15,"kind":"tcp","remote":"127.0.0.1:37280"}
+{"ts":"2026-12-04T18:31:26.804Z","level":"info","tag":"broker","msg":"client connected","id":"T-7002","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:27.202Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-01","score":0.7285}
+{"ts":"2026-12-04T18:31:27.203Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-01"}
+{"ts":"2026-12-04T18:31:27.203Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-01","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:27.203Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-01","topic":"railcop/barrier/LC-01/state"}
+{"ts":"2026-12-04T18:31:27.203Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-02","score":0.7209}
+{"ts":"2026-12-04T18:31:27.203Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-02"}
+{"ts":"2026-12-04T18:31:27.203Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-02","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:27.203Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-02","topic":"railcop/barrier/LC-02/state"}
+{"ts":"2026-12-04T18:31:27.203Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-03","score":0.7247}
+{"ts":"2026-12-04T18:31:27.203Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-03"}
+{"ts":"2026-12-04T18:31:27.204Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-03","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:27.204Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-03","topic":"railcop/barrier/LC-03/state"}
+{"ts":"2026-12-04T18:31:27.204Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-04","score":0.9132}
+{"ts":"2026-12-04T18:31:27.204Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-04"}
+{"ts":"2026-12-04T18:31:27.204Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-04","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:27.204Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-04","topic":"railcop/barrier/LC-04/state"}
+{"ts":"2026-12-04T18:31:27.204Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-05","score":0.9147}
+{"ts":"2026-12-04T18:31:27.204Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-05"}
+{"ts":"2026-12-04T18:31:27.204Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-05","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:27.204Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-05","topic":"railcop/barrier/LC-05/state"}
+{"ts":"2026-12-04T18:31:27.204Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-06","score":0.9116}
+{"ts":"2026-12-04T18:31:27.204Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-06"}
+{"ts":"2026-12-04T18:31:27.205Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-06","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:27.205Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-06","topic":"railcop/barrier/LC-06/state"}
+{"ts":"2026-12-04T18:31:27.205Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-07","score":0.9161}
+{"ts":"2026-12-04T18:31:27.205Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-07"}
+{"ts":"2026-12-04T18:31:27.205Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-07","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:27.205Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-07","topic":"railcop/barrier/LC-07/state"}
+{"ts":"2026-12-04T18:31:27.205Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7002","score":0.9988}
+{"ts":"2026-12-04T18:31:27.205Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7002"}
+{"ts":"2026-12-04T18:31:27.206Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7002","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:27.803Z","level":"debug","tag":"broker","msg":"socket open","n":16,"kind":"tcp","remote":"127.0.0.1:38378"}
+{"ts":"2026-12-04T18:31:27.804Z","level":"info","tag":"broker","msg":"client connected","id":"T-7001","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:28.203Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-08","score":0.9116}
+{"ts":"2026-12-04T18:31:28.204Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-08"}
+{"ts":"2026-12-04T18:31:28.204Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-08","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:28.204Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-08","topic":"railcop/barrier/LC-08/state"}
+{"ts":"2026-12-04T18:31:28.204Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-09","score":0.749}
+{"ts":"2026-12-04T18:31:28.204Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-09"}
+{"ts":"2026-12-04T18:31:28.204Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-09","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:28.204Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-09","topic":"railcop/barrier/LC-09/state"}
+{"ts":"2026-12-04T18:31:28.204Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-10","score":0.749}
+{"ts":"2026-12-04T18:31:28.204Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-10"}
+{"ts":"2026-12-04T18:31:28.204Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-10","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:28.204Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-10","topic":"railcop/barrier/LC-10/state"}
+{"ts":"2026-12-04T18:31:28.205Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7001","score":0.9989}
+{"ts":"2026-12-04T18:31:28.205Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7001"}
+{"ts":"2026-12-04T18:31:28.205Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7001","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:28.805Z","level":"debug","tag":"broker","msg":"socket open","n":17,"kind":"tcp","remote":"127.0.0.1:38394"}
+{"ts":"2026-12-04T18:31:28.805Z","level":"info","tag":"broker","msg":"client connected","id":"LC-01","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:28.805Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-01","filter":"railcop/barrier/LC-01/cmd","qos":1}
+{"ts":"2026-12-04T18:31:28.805Z","level":"debug","tag":"broker","msg":"socket open","n":18,"kind":"tcp","remote":"127.0.0.1:38402"}
+{"ts":"2026-12-04T18:31:28.806Z","level":"debug","tag":"broker","msg":"socket open","n":19,"kind":"tcp","remote":"127.0.0.1:38414"}
+{"ts":"2026-12-04T18:31:28.806Z","level":"info","tag":"broker","msg":"client connected","id":"LC-04","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:28.806Z","level":"debug","tag":"broker","msg":"socket open","n":20,"kind":"tcp","remote":"127.0.0.1:38426"}
+{"ts":"2026-12-04T18:31:28.806Z","level":"info","tag":"broker","msg":"client connected","id":"LC-02","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:28.806Z","level":"debug","tag":"broker","msg":"socket open","n":21,"kind":"tcp","remote":"127.0.0.1:38428"}
+{"ts":"2026-12-04T18:31:28.807Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-04","filter":"railcop/barrier/LC-04/cmd","qos":1}
+{"ts":"2026-12-04T18:31:28.807Z","level":"info","tag":"broker","msg":"client connected","id":"LC-03","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:28.807Z","level":"debug","tag":"broker","msg":"socket open","n":22,"kind":"tcp","remote":"127.0.0.1:38430"}
+{"ts":"2026-12-04T18:31:28.807Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-02","filter":"railcop/barrier/LC-02/cmd","qos":1}
+{"ts":"2026-12-04T18:31:28.807Z","level":"info","tag":"broker","msg":"client connected","id":"T-7002","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:28.807Z","level":"debug","tag":"broker","msg":"socket open","n":23,"kind":"tcp","remote":"127.0.0.1:38434"}
+{"ts":"2026-12-04T18:31:28.808Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-03","filter":"railcop/barrier/LC-03/cmd","qos":1}
+{"ts":"2026-12-04T18:31:28.808Z","level":"info","tag":"broker","msg":"client connected","id":"LC-06","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:28.808Z","level":"debug","tag":"broker","msg":"socket open","n":24,"kind":"tcp","remote":"127.0.0.1:38436"}
+{"ts":"2026-12-04T18:31:28.808Z","level":"info","tag":"broker","msg":"client connected","id":"LC-05","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:28.808Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-06","filter":"railcop/barrier/LC-06/cmd","qos":1}
+{"ts":"2026-12-04T18:31:28.808Z","level":"info","tag":"broker","msg":"client connected","id":"LC-07","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:28.809Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-05","filter":"railcop/barrier/LC-05/cmd","qos":1}
+{"ts":"2026-12-04T18:31:28.809Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-07","filter":"railcop/barrier/LC-07/cmd","qos":1}
+{"ts":"2026-12-04T18:31:29.203Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7002","score":0.9987}
+{"ts":"2026-12-04T18:31:29.203Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7002"}
+{"ts":"2026-12-04T18:31:29.203Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7002","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:29.806Z","level":"debug","tag":"broker","msg":"socket open","n":25,"kind":"tcp","remote":"127.0.0.1:38444"}
+{"ts":"2026-12-04T18:31:29.806Z","level":"debug","tag":"broker","msg":"socket open","n":26,"kind":"tcp","remote":"127.0.0.1:38458"}
+{"ts":"2026-12-04T18:31:29.806Z","level":"info","tag":"broker","msg":"client connected","id":"T-7001","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:29.806Z","level":"debug","tag":"broker","msg":"socket open","n":27,"kind":"tcp","remote":"127.0.0.1:38464"}
+{"ts":"2026-12-04T18:31:29.807Z","level":"info","tag":"broker","msg":"client connected","id":"LC-10","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:29.807Z","level":"info","tag":"broker","msg":"client connected","id":"LC-09","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:29.807Z","level":"debug","tag":"broker","msg":"socket open","n":28,"kind":"tcp","remote":"127.0.0.1:38474"}
+{"ts":"2026-12-04T18:31:29.807Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-10","filter":"railcop/barrier/LC-10/cmd","qos":1}
+{"ts":"2026-12-04T18:31:29.807Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-09","filter":"railcop/barrier/LC-09/cmd","qos":1}
+{"ts":"2026-12-04T18:31:29.808Z","level":"info","tag":"broker","msg":"client connected","id":"LC-08","role":"barrier","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:29.808Z","level":"debug","tag":"broker","msg":"subscribed","id":"LC-08","filter":"railcop/barrier/LC-08/cmd","qos":1}
+{"ts":"2026-12-04T18:31:30.204Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7001","score":0.9988}
+{"ts":"2026-12-04T18:31:30.204Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7001"}
+{"ts":"2026-12-04T18:31:30.204Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7001","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:30.805Z","level":"debug","tag":"broker","msg":"socket open","n":29,"kind":"tcp","remote":"127.0.0.1:38490"}
+{"ts":"2026-12-04T18:31:30.805Z","level":"info","tag":"broker","msg":"client connected","id":"T-7002","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:31.204Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7002","score":0.9988}
+{"ts":"2026-12-04T18:31:31.205Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7002"}
+{"ts":"2026-12-04T18:31:31.205Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7002","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:31.805Z","level":"debug","tag":"broker","msg":"socket open","n":30,"kind":"tcp","remote":"127.0.0.1:38496"}
+{"ts":"2026-12-04T18:31:31.805Z","level":"info","tag":"broker","msg":"client connected","id":"T-7001","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:32.205Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7001","score":0.9989}
+{"ts":"2026-12-04T18:31:32.205Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7001"}
+{"ts":"2026-12-04T18:31:32.205Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7001","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:32.805Z","level":"debug","tag":"broker","msg":"socket open","n":31,"kind":"tcp","remote":"127.0.0.1:38500"}
+{"ts":"2026-12-04T18:31:32.806Z","level":"info","tag":"broker","msg":"client connected","id":"T-7002","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:33.205Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7002","score":0.9988}
+{"ts":"2026-12-04T18:31:33.205Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7002"}
+{"ts":"2026-12-04T18:31:33.205Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7002","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:33.807Z","level":"debug","tag":"broker","msg":"socket open","n":32,"kind":"tcp","remote":"127.0.0.1:38508"}
+{"ts":"2026-12-04T18:31:33.807Z","level":"info","tag":"broker","msg":"client connected","id":"T-7001","role":"train","kind":"tcp","keepAlive":20}
+{"ts":"2026-12-04T18:31:34.205Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-01","score":0.9176}
+{"ts":"2026-12-04T18:31:34.205Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-01"}
+{"ts":"2026-12-04T18:31:34.205Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-01","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:34.205Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-01","topic":"railcop/barrier/LC-01/state"}
+{"ts":"2026-12-04T18:31:34.205Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-04","score":0.9132}
+{"ts":"2026-12-04T18:31:34.205Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-04"}
+{"ts":"2026-12-04T18:31:34.205Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-04","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:34.205Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-04","topic":"railcop/barrier/LC-04/state"}
+{"ts":"2026-12-04T18:31:34.206Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-02","score":0.9147}
+{"ts":"2026-12-04T18:31:34.206Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-02"}
+{"ts":"2026-12-04T18:31:34.206Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-02","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:34.206Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-02","topic":"railcop/barrier/LC-02/state"}
+{"ts":"2026-12-04T18:31:34.206Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-03","score":0.9161}
+{"ts":"2026-12-04T18:31:34.206Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-03"}
+{"ts":"2026-12-04T18:31:34.206Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-03","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:34.206Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-03","topic":"railcop/barrier/LC-03/state"}
+{"ts":"2026-12-04T18:31:34.206Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-06","score":0.9116}
+{"ts":"2026-12-04T18:31:34.206Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-06"}
+{"ts":"2026-12-04T18:31:34.206Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-06","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:34.206Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-06","topic":"railcop/barrier/LC-06/state"}
+{"ts":"2026-12-04T18:31:34.207Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-05","score":0.9147}
+{"ts":"2026-12-04T18:31:34.207Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-05"}
+{"ts":"2026-12-04T18:31:34.207Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-05","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:34.207Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-05","topic":"railcop/barrier/LC-05/state"}
+{"ts":"2026-12-04T18:31:34.207Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"LC-07","score":0.9161}
+{"ts":"2026-12-04T18:31:34.207Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"LC-07"}
+{"ts":"2026-12-04T18:31:34.207Z","level":"info","tag":"broker","msg":"client disconnected","id":"LC-07","role":"barrier","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:34.207Z","level":"warn","tag":"broker","msg":"publishing last-will","id":"LC-07","topic":"railcop/barrier/LC-07/state"}
+{"ts":"2026-12-04T18:31:34.207Z","level":"sec","tag":"broker","msg":"MQTT IDS flagged a client","clientId":"T-7001","score":0.9989}
+{"ts":"2026-12-04T18:31:34.207Z","level":"sec","tag":"broker","msg":"IDS dropping connection","clientId":"T-7001"}
+{"ts":"2026-12-04T18:31:34.207Z","level":"info","tag":"broker","msg":"client disconnected","id":"T-7001","role":"train","reason":"ids_blocked"}
+{"ts":"2026-12-04T18:31:34.807Z","level":"debug","tag":"broker","msg":"socket open","n":33,"kind":"tcp","remote":"127.0.0.1:38510"}
+{"ts":"2026-12-04T18:31:34.807Z","level":"info","tag":"broker","msg":"client connected","id":"T-7002","role":"train","kind":"tcp","keepAlive":20}

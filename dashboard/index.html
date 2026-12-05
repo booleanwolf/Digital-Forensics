@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RailCop — Operations Control Centre</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <svg viewBox="0 0 24 24" width="20" height="20"><path d="M3 18h18M6 14l3-9h6l3 9z" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="9" r="1.6" fill="currentColor"/></svg>
+    <span>RAILCOP<em>OCC</em></span>
+  </div>
+  <nav class="tabs" id="tabs">
+    <button class="on" data-view="overview">Overview</button>
+    <button data-view="crossings">Crossings</button>
+    <button data-view="redundancy">Redundancy</button>
+    <button data-view="security">Security</button>
+  </nav>
+  <div class="status">
+    <span class="pill" id="pProfile">—</span>
+    <span class="pill" id="pDetector">no detector</span>
+    <span class="pill" id="pLink">connecting…</span>
+    <span class="clock" id="clock"></span>
+  </div>
+</header>
+
+<main>
+<!-- ============================================ OVERVIEW ============= -->
+<section class="view on" id="view-overview">
+  <div class="grid-kpi">
+    <div class="card kpi"><label>Trains tracked</label><b id="kTrains">0</b><small id="kTrainsSub">—</small></div>
+    <div class="card kpi"><label>Crossings closed</label><b id="kClosed">0</b><small id="kClosedSub">of 0</small></div>
+    <div class="card kpi"><label>Telemetry in</label><b id="kTel">0</b><small>samples</small></div>
+    <div class="card kpi"><label>Commands out</label><b id="kCmd">0</b><small id="kCmdSub">—</small></div>
+    <div class="card kpi alertable" id="kRejCard"><label>Rejected / quarantined</label><b id="kRej">0</b><small id="kRejSub">—</small></div>
+    <div class="card kpi"><label>Broker</label><b id="kBroker">—</b><small id="kBrokerSub">clients</small></div>
+  </div>
+
+  <div class="card">
+    <div class="cardHead"><h2>Corridor</h2><span class="muted" id="corridorMeta"></span></div>
+    <canvas id="geo" width="1400" height="520"></canvas>
+  </div>
+
+  <div class="card">
+    <div class="cardHead"><h2>Chainage view</h2><span class="muted">crossings, approach zones and consists along the line</span></div>
+    <canvas id="strip" width="1400" height="190"></canvas>
+  </div>
+
+  <div class="card">
+    <div class="cardHead"><h2>Trains</h2></div>
+    <div class="tableWrap"><table id="trainTable"><thead><tr>
+      <th>Train</th><th>Source</th><th>Chainage</th><th>Speed</th><th>Accel</th><th>Dir</th>
+      <th>Lat. off</th><th>Age</th><th>Next crossing</th><th>ETA</th><th>Trust</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ============================================ CROSSINGS ============ -->
+<section class="view" id="view-crossings">
+  <div class="crossGrid" id="crossGrid"></div>
+</section>
+
+<!-- ============================================ REDUNDANCY =========== -->
+<section class="view" id="view-redundancy">
+  <div class="grid-kpi">
+    <div class="card kpi"><label>Decisions arbitrated</label><b id="rDec">0</b><small>across all crossings</small></div>
+    <div class="card kpi"><label>Won by direct path</label><b id="rDirect">0</b><small id="rDirectPct">—</small></div>
+    <div class="card kpi"><label>Won by central path</label><b id="rCentral">0</b><small id="rCentralPct">—</small></div>
+    <div class="card kpi"><label>Corroborated</label><b id="rCorr">0</b><small>both paths agreed</small></div>
+    <div class="card kpi alertable" id="rDisCard"><label>Divergences</label><b id="rDis">0</b><small>paths disagreed</small></div>
+    <div class="card kpi"><label>Median head start</label><b id="rGain">—</b><small>winner over loser</small></div>
+  </div>
+  <div class="card">
+    <div class="cardHead"><h2>Which path got there first</h2><span class="muted">per crossing, cumulative</span></div>
+    <canvas id="raceChart" width="1400" height="300"></canvas>
+  </div>
+  <div class="card">
+    <div class="cardHead"><h2>Path health matrix</h2><span class="muted">a crossing is protected while any one row is green</span></div>
+    <div class="tableWrap"><table id="healthTable"><thead><tr>
+      <th>Crossing</th><th>Direct (A)</th><th>Central (B)</th><th>Boom</th><th>Reservations</th>
+      <th>Rx A</th><th>Rx B</th><th>Fail-safe events</th><th>Median head start</th>
+    </tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ============================================ SECURITY ============= -->
+<section class="view" id="view-security">
+  <div class="grid-kpi">
+    <div class="card kpi"><label>Profile</label><b id="sProfile">—</b><small id="sProfileSub">—</small></div>
+    <div class="card kpi"><label>Detector</label><b id="sDetector">none</b><small>inline model</small></div>
+    <div class="card kpi alertable" id="sEventsCard"><label>Security events</label><b id="sEvents">0</b><small>last 10 min</small></div>
+    <div class="card kpi"><label>Auth failures</label><b id="sAuth">0</b><small>at broker</small></div>
+    <div class="card kpi"><label>ACL denials</label><b id="sAcl">0</b><small>at broker</small></div>
+    <div class="card kpi"><label>Rate limited</label><b id="sRate">0</b><small>at broker</small></div>
+  </div>
+  <div class="card">
+    <div class="cardHead"><h2>Rejection reasons</h2><span class="muted">why messages were refused, all nodes</span></div>
+    <canvas id="rejChart" width="1400" height="260"></canvas>
+  </div>
+  <div class="card">
+    <div class="cardHead"><h2>Event stream</h2><span class="muted" id="secMeta"></span></div>
+    <div class="feed" id="secFeed"></div>
+  </div>
+</section>
+</main>
+
+<script src="dash.js"></script>
+</body>
+</html>

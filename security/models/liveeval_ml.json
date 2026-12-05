@@ -1,0 +1,55 @@
+{
+  "config": "ml",
+  "env": {
+    "RAILCOP_SEC_PROFILE": "baseline",
+    "RAILCOP_DETECT": "on"
+  },
+  "scenarioB": {
+    "scenario": "B_rogue_release",
+    "target": "LC-03",
+    "legitimatelyClosed": true,
+    "stateBeforeAttack": "CLOSING",
+    "stateAfterAttack": "CLOSING",
+    "rejectedByBarrier": {
+      "crossingId": "LC-03",
+      "name": "Malibagh",
+      "roadClass": "primary",
+      "lat": 23.7544,
+      "lon": 90.417,
+      "chainageM": 3480,
+      "profile": "baseline",
+      "detector": "gru-physio (DL)",
+      "state": "CLOSING",
+      "position": 0.802,
+      "reservations": [
+        "T-7001"
+      ],
+      "lastInputAgeMs": 120,
+      "failsafeCount": 0,
+      "pathHealth": {
+        "direct": "up",
+        "central": "up"
+      },
+      "trains": [
+        {
+          "trainId": "T-7001",
+          "chainage": 2978,
+          "speedMps": 10.794,
+          "direction": 1,
+          "ageMs": 122,
+          "lastPath": "direct"
+        }
+      ]
+    },
+    "outcome": "DEFENDED (boom stayed closed)"
+  },
+  "scenarioA": {
+    "scenario": "A_clearspoof",
+    "target": "LC-05",
+    "legitimatelyClosedAfterSec": "6.4",
+    "reopenedDuringAttack": false,
+    "finalState": "FAILSAFE_CLOSED",
+    "detector": "gru-physio (DL)",
+    "outcome": "DEFENDED (spoof could not reopen the crossing)"
+  }
+}
